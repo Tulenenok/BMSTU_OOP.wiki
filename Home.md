@@ -8,7 +8,7 @@
 
 💡 [Лекции 2022](https://youtube.com/playlist?list=PLZ8Sl-GV4E_XLLwn12hUmQqpVu5PxLUdh)
 
-💡[Примеры к лекциям](https://cloud.mail.ru/public/pUEM/xQLGPtve6)
+💡 [Примеры к лекциям](https://cloud.mail.ru/public/pUEM/xQLGPtve6)
 
 ### Список вопросов
 
